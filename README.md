@@ -1,3 +1,5 @@
+![Fry, Bender e Leela em pixel art no hangar da Planet Express](docs/assets/futurama-banner.gif)
+
 # Futurama Android
 
 Port nativo experimental para Android do [Futurama: The Game: The Recomp](https://github.com/hiburn8/Futurama-The-Game-The-Recomp), de hiburn8. Mantém o código e o histórico do projeto original; as adaptações Android estão em `GenissonEmilio/Futurama-Android`.
